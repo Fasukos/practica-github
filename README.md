@@ -1,2 +1,2 @@
 # practica-github
-Repositorio de practica para mi primer Pull Request
+Repositorio de práctica para mi primer Pull Request en GitHub.
